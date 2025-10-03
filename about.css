@@ -1,0 +1,100 @@
+@font-face {
+    font-family: 'bold';
+    src: url(Intro\ Bold\ Alt.otf);
+}
+
+@font-face {
+    font-family: 'mid';
+    src: url(Intro\ Black\ Alt.otf);
+}
+
+@font-face {
+    font-family: 'light';
+    src: url(Intro\ Light\ Alt.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 30px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+.videocon{
+            position:absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+}
+
+video {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        object-fit: cover;
+}
+
+.logo {
+        width: 1rem;
+        height: 60px;
+        display: flex;
+    
+}
+
+.nav-links {
+            font-family: 'mid';
+            display: flex;
+}
+
+.nav-links li {
+            list-style: none;
+            margin-left: 30px;
+}
+
+.nav-links a {
+            text-decoration: none;
+            color: black;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+                    background: darkgreen;
+}
+
+.maintxt {
+            font-family: 'bold';
+            position: absolute;
+            top: 15%;
+            right: 10%;
+            left: 10%;
+            color: green
+}
+.maintxt h1 {
+            font-size: 45px;
+}
+
+footer{
+        font-family: 'light';
+        position: absolute;
+        top: 102%;
+        left: 0%;
+        color: black;
+        background-color: white;
+        width: 100%;
+        height: 3%;
+}
